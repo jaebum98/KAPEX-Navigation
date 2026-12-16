@@ -1,0 +1,59 @@
+[0.236s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '--base-paths', 'navigation2/nav2_costmap_2d', 'navigation2/nav2_common', 'navigation2/nav2_msgs', 'navigation2/nav2_util', 'navigation2/nav2_voxel_grid']
+[0.236s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['navigation2/nav2_costmap_2d', 'navigation2/nav2_common', 'navigation2/nav2_msgs', 'navigation2/nav2_util', 'navigation2/nav2_voxel_grid'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=False, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7eb34a367100>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x7eb34a366050>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x7eb34a366050>>, mixin_verb=('list',))
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.410s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.410s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.410s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.410s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.410s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jslab/Downloads/navigation2_kapex/src/navigation2/nav2_costmap_2d', '/home/jslab/Downloads/navigation2_kapex/src/navigation2/nav2_common', '/home/jslab/Downloads/navigation2_kapex/src/navigation2/nav2_msgs', '/home/jslab/Downloads/navigation2_kapex/src/navigation2/nav2_util', '/home/jslab/Downloads/navigation2_kapex/src/navigation2/nav2_voxel_grid'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_costmap_2d) by extension 'ros'
+[0.422s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation2/nav2_costmap_2d' with type 'ros.ament_cmake' and name 'nav2_costmap_2d'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extensions ['ignore', 'ignore_ament_install']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extension 'ignore_ament_install'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extensions ['colcon_pkg']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extension 'colcon_pkg'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extensions ['colcon_meta']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extension 'colcon_meta'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extensions ['ros']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_common) by extension 'ros'
+[0.423s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation2/nav2_common' with type 'ros.ament_cmake' and name 'nav2_common'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extension 'ignore_ament_install'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extensions ['colcon_pkg']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extension 'colcon_pkg'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extensions ['colcon_meta']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extension 'colcon_meta'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_msgs) by extension 'ros'
+[0.424s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation2/nav2_msgs' with type 'ros.ament_cmake' and name 'nav2_msgs'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extensions ['ignore', 'ignore_ament_install']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extension 'ignore'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extension 'ignore_ament_install'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extensions ['colcon_pkg']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_util) by extension 'ros'
+[0.426s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation2/nav2_util' with type 'ros.ament_cmake' and name 'nav2_util'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extensions ['ignore', 'ignore_ament_install']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extension 'ignore'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extension 'ignore_ament_install'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extensions ['colcon_pkg']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extension 'colcon_pkg'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extensions ['colcon_meta']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extension 'colcon_meta'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extensions ['ros']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(navigation2/nav2_voxel_grid) by extension 'ros'
+[0.426s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation2/nav2_voxel_grid' with type 'ros.ament_cmake' and name 'nav2_voxel_grid'
+[0.426s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults

@@ -1,0 +1,8 @@
+<library path="dynamic_obstacle_costmap_plugin">
+  <class type="dynamic_obstacle_costmap_plugin::DynamicObstacleLayer"
+         base_class_type="nav2_costmap_2d::Layer">
+    <description>
+      A costmap layer that adds predictive costs for dynamic obstacles.
+    </description>
+  </class>
+</library>

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<robot name="kapex">
+  <link name="lidar_2d_link">
+    <visual>
+      <!-- KAPEX 메시의 발바닥을 링크 기준 높이 0에 맞춥니다. -->
+      <origin xyz="0 0 0.91" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://my_robot_description/meshes/kapex_1p5.stl"/>
+      </geometry>
+      <material name="kapex_gray">
+        <color rgba="0.5 0.5 0.5 1.0"/>
+      </material>
+    </visual>
+  </link>
+</robot>

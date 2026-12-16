@@ -28,9 +28,12 @@ colcon build --symlink-install
 source install/setup.bash
 ros2 pkg prefix --share nav2_bringup
 ros2 pkg prefix --share my_robot_description
+ros2 pkg prefix --share kapex_controller_selector
 ```
 
 `--skip-keys`는 `dynamic_obstacle_tracker`에 선언된 `libeigen3-dev`와 `dlib`를 위의 APT 명령에서 설치했기 때문에 사용합니다. `nav2_bringup`의 경로는 이 워크스페이스의 `install/` 아래에 있어야 합니다. 빌드는 다른 Nav2 오버레이를 불러오지 않은 터미널에서 시작합니다.
+
+컨트롤러 선택기 패키지의 이름이 바뀐 버전으로 업데이트할 때는 새 빌드·설치 디렉터리에서 다시 빌드하거나 기존 생성 디렉터리를 정리한 뒤 다시 빌드합니다. 별도 Nav2 파라미터 파일을 사용 중이면 선택기 설정의 최상위 키를 `kapex_controller_selector`로 맞춥니다.
 
 ## 2. 기본 지도에서 실행
 
@@ -122,7 +125,7 @@ ros2 launch nav2_bringup bringup_launch.py map:="$MAP_YAML" \
 | `bt_navigator` | 목표 처리와 재계획을 수행합니다. 현재 Navigator의 `global_frame`은 `odom`, `robot_base_frame`은 `lidar_2d_link`입니다. `default_nav_to_pose_bt_xml`은 [컨트롤러 선택 BT](navigation2/nav2_bt_navigator/behavior_trees/navigate_to_pose_with_controller_selector.xml)를 가리킵니다. |
 | `planner_server` | BT의 기본 planner는 `GridBased`입니다. Smac State Lattice를 사용하며 5 cm 격자와 0.5 m 회전 반경, 차동 구동 모션 프리미티브가 지정돼 있습니다. `NavFn`도 등록돼 있고 `use_astar: false`이므로 Dijkstra 방식으로 동작합니다. |
 | `controller_server` | `RPP`(Regulated Pure Pursuit)와 `MPPI`를 모두 등록합니다. RPP의 `desired_linear_vel`과 `lookahead_dist`는 희망 속도와 경로 추종 시 앞을 보는 거리를 설정합니다. MPPI는 Rotation Shim과 `DiffDrive` 모델을 사용하며 `time_steps`와 `model_dt`가 예측 구간을 결정합니다. |
-| `g1_controller_selector` | FollowPath 피드백의 남은 거리에 따라 컨트롤러 ID를 `/controller_selector`에 발행합니다. 전환 기준은 근거리 0.5 m, 원거리 0.7 m이며 현재 선택되는 ID는 두 경우 모두 `RPP`입니다. BT XML의 기본 컨트롤러는 `MPPI`이며 선택 메시지가 없을 때 사용됩니다. |
+| `kapex_controller_selector` | FollowPath 피드백의 남은 거리에 따라 컨트롤러 ID를 `/controller_selector`에 발행합니다. 전환 기준은 근거리 0.5 m, 원거리 0.7 m이며 현재 선택되는 ID는 두 경우 모두 `RPP`입니다. BT XML의 기본 컨트롤러는 `MPPI`이며 선택 메시지가 없을 때 사용됩니다. |
 | `local_costmap` | `map` 프레임에서 로봇 주변 10 m × 10 m를 0.06 m 해상도로 갱신합니다. 활성 레이어는 LiDAR 장애물과 inflation입니다. `footprint`는 충돌 검사에 쓰는 로봇 외곽을, `inflation_radius`는 장애물 주변에 비용을 부여하는 반경을 정의합니다. |
 | `global_costmap` | `map` 프레임에서 정적 지도, LiDAR 장애물과 inflation을 합칩니다. 현재 해상도는 0.05 m입니다. 지도나 이 값을 변경할 때는 State Lattice의 프리미티브 해상도도 맞춥니다. |
 | `map_server` | 지도와 발행 프레임을 다룹니다. 기본 bringup에서 `yaml_filename`은 launch의 `map:=...` 값으로 지정됩니다. |

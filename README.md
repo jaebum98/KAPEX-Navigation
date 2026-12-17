@@ -6,6 +6,8 @@
 
 ## 1. 설치 및 빌드
 
+**권장 설치 위치**는 KAPEX의 ROS 2 주행 PC입니다. 외부 PC에서 실행할 경우 로봇의 센서·오도메트리·TF를 수신하고 속도 명령을 로봇으로 보낼 수 있어야 합니다.
+
 Ubuntu 22.04와 ROS 2 Humble을 사용합니다. ROS 2가 처음이라면 공식 설치 가이드에서 ROS 패키지 저장소를 설정하고 `ros-humble-desktop`을 설치합니다. 기본 launch는 RViz를 함께 실행하므로 화면을 띄울 수 있는 환경에서 실행합니다. [ROS 2 Humble Ubuntu 설치 가이드](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 
 ```bash

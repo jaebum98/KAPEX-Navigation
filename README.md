@@ -159,7 +159,7 @@ sudo apt install -y python3-open3d python3-numpy python3-yaml
 
 ### 샘플 PCD 실행
 
-`navigation2_kapex` 워크스페이스 루트에서 아래 명령을 실행합니다. 첫 번째 인자는 입력 PCD이고, 두 번째 인자는 확장자를 뺀 출력 경로입니다. 예제는 상위 `KAPEX_Library` 폴더의 `Humanoid_RMS`에 있는 샘플을 읽어 워크스페이스 아래 `generated/l8_pcd.pgm`과 `generated/l8_pcd.yaml`을 만듭니다.
+워크스페이스 루트에서 아래 명령을 실행합니다. 첫 번째 인자는 입력 PCD이고, 두 번째 인자는 확장자를 뺀 출력 경로입니다.
 
 ```bash
 python3 src/pcd_to_pgm/pcd_to_pgm.py \
